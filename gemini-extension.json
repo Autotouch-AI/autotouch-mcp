@@ -1,0 +1,10 @@
+{
+  "name": "autotouch",
+  "version": "1.0.1",
+  "description": "Find your best accounts and prospects, research and enrich them, and run sequences and tasks in Autotouch from your AI client.",
+  "mcpServers": {
+    "autotouch": {
+      "httpUrl": "https://app.autotouch.ai/api/connected-apps/mcp"
+    }
+  }
+}

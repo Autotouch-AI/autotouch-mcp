@@ -1,0 +1,14 @@
+{
+  "name": "autotouch",
+  "displayName": "Autotouch AI",
+  "version": "1.0.1",
+  "description": "Find your best accounts and prospects, research and enrich them, and run sequences and tasks in Autotouch from your AI client.",
+  "author": {
+    "name": "Autotouch AI",
+    "email": "support@autotouch.ai"
+  },
+  "homepage": "https://www.autotouch.ai",
+  "repository": "https://github.com/Autotouch-AI/autotouch-mcp",
+  "keywords": ["autotouch", "sales", "prospecting", "sequences", "enrichment", "mcp"],
+  "mcpServers": "./mcp.json"
+}

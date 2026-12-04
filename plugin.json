@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "autotouch",
+  "version": "1.0.1",
+  "description": "Find your best accounts and prospects, research and enrich them, and run sequences and tasks in Autotouch from your AI client.",
+  "author": {
+    "name": "Autotouch AI",
+    "email": "support@autotouch.ai",
+    "url": "https://www.autotouch.ai"
+  },
+  "keywords": ["autotouch", "sales", "prospecting", "sequences", "enrichment", "crm", "leads", "outbound"]
+}

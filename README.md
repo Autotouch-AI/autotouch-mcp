@@ -65,6 +65,20 @@ Add Autotouch as a custom connector, enter the server URL above, then sign in an
 
 Add Autotouch as a custom app or connector, enter the server URL above, then sign in and approve the permissions you want.
 
+### Install in Gemini CLI / Kiro / Cursor
+
+Gemini CLI:
+
+```bash
+gemini extensions install https://github.com/Autotouch-AI/autotouch-mcp
+```
+
+Kiro: this repository is a Kiro power (`plugin.json` and `mcp.json`). Add it from its GitHub URL, `https://github.com/Autotouch-AI/autotouch-mcp`.
+
+Cursor: this repository is a Cursor plugin (`.cursor-plugin/plugin.json` and `mcp.json`). Until it is listed in the Cursor Marketplace, add the server from `mcp.json` to your Cursor MCP settings.
+
+Sign in to Autotouch when prompted. No API key is needed.
+
 ### Other MCP clients
 
 Point any client that supports remote Streamable HTTP servers with OAuth at `https://app.autotouch.ai/api/connected-apps/mcp`.
