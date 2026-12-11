@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "autotouch",
+  "displayName": "Autotouch AI",
+  "version": "1.0.1",
+  "description": "Research accounts, find verified emails and mobiles, and build or run multichannel sequences and tasks in Autotouch from your AI client.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Build a list of SDR managers at B2B software companies in New York and put it in a Research Table",
+    "Which of my accounts are showing buying signals this week, and what should I do next?",
+    "Show my tasks due today and open the sequence they belong to"
+  ],
+  "author": {
+    "name": "Autotouch AI",
+    "email": "support@autotouch.ai",
+    "url": "https://www.autotouch.ai"
+  },
+  "homepage": "https://www.autotouch.ai/docs/api/connect-chatgpt-claude",
+  "repository": "https://github.com/Autotouch-AI/autotouch-mcp",
+  "keywords": [
+    "autotouch",
+    "sales",
+    "prospecting",
+    "sequences",
+    "enrichment",
+    "crm",
+    "leads",
+    "mcp"
+  ]
+}

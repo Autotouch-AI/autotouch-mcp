@@ -1,6 +1,6 @@
 # Autotouch MCP server
 
-Work your [Autotouch](https://www.autotouch.ai) workspace from GitHub Copilot, ChatGPT, Claude, Claude Code and any other MCP client. Autotouch is an AI sales engagement platform: research accounts, find contacts, build lists, and run multichannel sequences and tasks.
+Work your [Autotouch](https://www.autotouch.ai) workspace from GitHub Copilot, ChatGPT, Claude, Claude Code, Google Antigravity, Gemini CLI and any other MCP client. Autotouch is an AI sales engagement platform: research accounts, find contacts, build lists, and run multichannel sequences and tasks.
 
 This is a hosted (remote) MCP server. There is nothing to install or run locally. This repository holds the documentation and the registry entry; the server itself runs at Autotouch.
 
@@ -65,7 +65,9 @@ Add Autotouch as a custom connector, enter the server URL above, then sign in an
 
 Add Autotouch as a custom app or connector, enter the server URL above, then sign in and approve the permissions you want.
 
-### Install in Gemini CLI / Kiro / Cursor
+### Install in Google Antigravity / Gemini CLI / Kiro / Cursor
+
+Google Antigravity: this repository is an Antigravity plugin (`.antigravity-plugin/plugin.json` and `mcp_config.json`). Install it from its GitHub URL, `https://github.com/Autotouch-AI/autotouch-mcp`, or via the Antigravity Marketplace once listed.
 
 Gemini CLI:
 

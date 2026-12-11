@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "autotouch": {
+      "url": "https://app.autotouch.ai/api/connected-apps/mcp"
+    }
+  }
+}
