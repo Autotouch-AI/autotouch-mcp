@@ -1,0 +1,20 @@
+{
+  "name": "autotouch",
+  "version": "1.0.1",
+  "description": "Find your best accounts and prospects, research and enrich them, and run sequences and tasks in Autotouch from Claude.",
+  "author": {
+    "name": "Autotouch AI",
+    "email": "support@autotouch.ai",
+    "url": "https://www.autotouch.ai"
+  },
+  "homepage": "https://www.autotouch.ai",
+  "repository": "https://github.com/Autotouch-AI/autotouch-mcp",
+  "license": "MIT",
+  "keywords": ["autotouch", "sales", "prospecting", "sequences", "enrichment", "crm", "leads", "outbound", "mcp"],
+  "mcpServers": {
+    "autotouch": {
+      "type": "http",
+      "url": "https://app.autotouch.ai/api/connected-apps/mcp"
+    }
+  }
+}
