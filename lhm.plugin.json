@@ -1,0 +1,21 @@
+{
+  "identifier": "autotouch-ai-autotouch-mcp",
+  "name": "Autotouch AI",
+  "version": "1.0.1",
+  "description": "Find your best B2B accounts and prospects, research and enrich contacts, review buying signals, and run multichannel sequences and tasks in Autotouch.",
+  "author": "Autotouch AI",
+  "authorUrl": "https://github.com/Autotouch-AI",
+  "homepage": "https://www.autotouch.ai/docs/api/connect-chatgpt-claude",
+  "cloudEndpoint": "https://app.autotouch.ai/api/connected-apps/mcp",
+  "icon": "https://xngmfnzrpywxbiqozmtj.supabase.co/storage/v1/object/public/listing-public/brand/icon-1024x1024.png",
+  "category": "productivity",
+  "tags": [
+    "sales",
+    "b2b",
+    "outbound",
+    "crm",
+    "enrichment",
+    "sequences",
+    "prospecting"
+  ]
+}

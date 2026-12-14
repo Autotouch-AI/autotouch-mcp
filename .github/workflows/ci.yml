@@ -1,0 +1,89 @@
+name: Validate Manifests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate JSON manifests and required files
+        run: |
+          python3 - <<'EOF'
+          import json
+          import pathlib
+          import re
+
+          CANONICAL_MCP_URL = "https://app.autotouch.ai/api/connected-apps/mcp"
+          root = pathlib.Path(".")
+
+          required_files = [
+              "README.md",
+              "GEMINI.md",
+              "LICENSE",
+              "gemini-extension.json",
+              "server.json",
+              "mcp.json",
+              "mcp_config.json",
+              "plugin.json",
+              "lhm.plugin.json",
+              ".cursor-plugin/plugin.json",
+              ".antigravity-plugin/plugin.json",
+          ]
+          for rel in required_files:
+              p = root / rel
+              assert p.is_file() and p.stat().st_size > 0, f"Missing or empty file: {rel}"
+
+          json_files = [f for f in required_files if f.endswith(".json")]
+          loaded = {}
+          for rel in json_files:
+              loaded[rel] = json.loads((root / rel).read_text(encoding="utf-8"))
+
+          # 1. Gemini CLI extension manifest validation
+          gemini = loaded["gemini-extension.json"]
+          assert re.fullmatch(r"[a-z0-9-]+", gemini["name"]), f"Invalid Gemini extension name: {gemini['name']}"
+          assert gemini["version"].strip(), "gemini-extension.json missing version"
+          assert gemini["description"].strip(), "gemini-extension.json missing description"
+          ctx_file = gemini.get("contextFileName")
+          assert ctx_file and (root / ctx_file).is_file(), f"Invalid contextFileName: {ctx_file}"
+          assert gemini["mcpServers"]["autotouch"]["httpUrl"] == CANONICAL_MCP_URL
+
+          # 2. LobeHub Marketplace manifest validation
+          lhm = loaded["lhm.plugin.json"]
+          assert re.fullmatch(r"[\da-z][\d_a-z-]*", lhm["identifier"]), f"Invalid LobeHub identifier: {lhm['identifier']}"
+          assert lhm["name"].strip(), "lhm.plugin.json missing name"
+          assert lhm["version"].strip(), "lhm.plugin.json missing version"
+          for url_field in ("authorUrl", "homepage", "cloudEndpoint", "icon"):
+              val = lhm[url_field]
+              assert val.startswith("https://"), f"lhm.plugin.json {url_field} must be https:// URL: {val}"
+          assert lhm["cloudEndpoint"] == CANONICAL_MCP_URL
+
+          # 3. Cross-manifest endpoint and version consistency
+          assert loaded["mcp.json"]["mcpServers"]["autotouch"]["url"] == CANONICAL_MCP_URL
+          assert loaded["mcp_config.json"]["mcpServers"]["autotouch"]["url"] == CANONICAL_MCP_URL
+          assert loaded["server.json"]["remotes"][0]["url"] == CANONICAL_MCP_URL
+
+          versions = {
+              rel: loaded[rel]["version"]
+              for rel in (
+                  "gemini-extension.json",
+                  "server.json",
+                  "plugin.json",
+                  "lhm.plugin.json",
+                  ".cursor-plugin/plugin.json",
+                  ".antigravity-plugin/plugin.json",
+              )
+          }
+          assert len(set(versions.values())) == 1, f"Version mismatch across manifests: {versions}"
+
+          print(f"All {len(required_files)} required files and {len(json_files)} JSON manifests validated (version {gemini['version']}).")
+          EOF
