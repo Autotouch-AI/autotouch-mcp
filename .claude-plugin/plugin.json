@@ -1,6 +1,6 @@
 {
   "name": "autotouch",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Find your best accounts and prospects, research and enrich them, and run sequences and tasks in Autotouch from Claude.",
   "author": {
     "name": "Autotouch AI",
@@ -8,9 +8,23 @@
     "url": "https://www.autotouch.ai"
   },
   "homepage": "https://www.autotouch.ai",
+  "documentationUrl": "https://www.autotouch.ai/docs/api/connect-chatgpt-claude",
+  "privacyPolicyUrl": "https://www.autotouch.ai/privacy-policy",
+  "termsOfServiceUrl": "https://www.autotouch.ai/terms-of-service",
+  "supportUrl": "mailto:support@autotouch.ai",
   "repository": "https://github.com/Autotouch-AI/autotouch-mcp",
   "license": "MIT",
-  "keywords": ["autotouch", "sales", "prospecting", "sequences", "enrichment", "crm", "leads", "outbound", "mcp"],
+  "keywords": [
+    "autotouch",
+    "sales",
+    "prospecting",
+    "sequences",
+    "enrichment",
+    "crm",
+    "leads",
+    "outbound",
+    "mcp"
+  ],
   "mcpServers": {
     "autotouch": {
       "type": "http",

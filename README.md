@@ -91,7 +91,7 @@ Try prompts like:
 
 - "Build a list of SDR managers at B2B software companies in New York and put it in a Research Table."
 - "Which of my accounts are showing buying signals this week, and what should I do next?"
-- "Show my tasks due today and open the sequence they belong to."
+- "Show my open tasks and open the sequence they belong to."
 
 ## Permissions and safety
 
@@ -102,9 +102,17 @@ On the consent screen you choose what to grant:
 - Read tasks.
 - Use Autotouch with your account permissions (needed for anything that acts).
 
-The assistant acts as you, with your existing Autotouch permissions and workspace credits. Anything that changes data, spends credits or can reach a person asks for your confirmation first. Nothing is sent to a prospect without your approval. A read-only connection cannot run actions.
+The assistant acts as you, with your existing Autotouch permissions and workspace credits. Anything that changes data, spends credits or can reach a person asks for your confirmation first. Sequence sends follow that sequence's approval settings. A read-only connection cannot run actions.
 
 A connection lasts 30 days. To disconnect, open **Connected apps** in Autotouch and remove the connection.
+
+## Contact data and opt-outs
+
+**Contact data.** Business contact details come from third-party business data providers, public web sources and records your team adds. We process them on the basis of legitimate interests in business-to-business sales. Anyone listed can ask for access, correction or removal at [support@autotouch.ai](mailto:support@autotouch.ai).
+
+**Opt-outs.** You can add an unsubscribe link to sequence emails. When someone unsubscribes, their address is blocked in your workspace and their active sequences end. You're responsible for following the outreach laws that apply to you.
+
+**Data from your assistant.** What you ask the assistant to save, such as leads, notes and sequences, is stored in your Autotouch workspace and stays there until it is deleted. See the [privacy policy](https://www.autotouch.ai/privacy-policy).
 
 ## Troubleshooting
 
